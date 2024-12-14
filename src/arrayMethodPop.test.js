@@ -38,6 +38,7 @@ test('pop from empty array', () => {
 
 test('pop ignores arguments', () => {
   const source = [7, 6, 5, 1];
+
   const result = source.pop2(2);
 
   expect(source)
